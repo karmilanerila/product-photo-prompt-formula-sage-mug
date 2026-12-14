@@ -10,5 +10,5 @@ filled example (matte sage ceramic mug) resolving every slot into a
 shootable studio scene. `main.py` writes the entry to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (484 chars, 66 words).
 
-Bounty: https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b
+[The Product Photo Prompt Formula on make.fun](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
 Built for make.fun: https://make.fun/c/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?ref=h379tqrk
